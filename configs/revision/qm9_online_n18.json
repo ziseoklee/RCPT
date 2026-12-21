@@ -1,0 +1,85 @@
+{
+  "config": {
+    "generators_path": "pretrained_models/cEDM_mu/generative_model_ema_2020.npy",
+    "args_generators_path": "pretrained_models/cEDM_mu/args_2020.pickle",
+    "methods": [
+      "anchor_proposal",
+      "vcg_proposal",
+      "rcpt_proposal"
+    ],
+    "fit_particles": 16,
+    "deploy_particles": 18,
+    "deploy_batches": 1,
+    "online_fit_output": true,
+    "n_nodes": 19,
+    "target_quantile": 0.8,
+    "reward_betas": [
+      1.0,
+      1.0
+    ],
+    "anchor_scale": 0.25,
+    "weight_mode": "smc",
+    "resample_ess_fraction": 0.5,
+    "include_base_drift_basis": false,
+    "normalize_basis_rms": true,
+    "reward_basis_order": 6,
+    "reward_basis_family": "legendre",
+    "success_tolerance": 1.0,
+    "ridge": 1e-08,
+    "coefficient_clip": 2.0,
+    "hutchinson_samples": 1,
+    "hutchinson_seed_offset": 1000003,
+    "loo_method": "deletion",
+    "regularized_direct_strength": 1.0,
+    "fit_seed": 271828,
+    "deploy_seed": 314159,
+    "diffusion_steps": 1000,
+    "rdkit": true,
+    "output_dir": "outputs/revision_online_n18/seed_271828"
+  },
+  "target": {
+    "validation_row": 10166,
+    "qm9_index": 76096,
+    "selection_quantile": 0.8,
+    "selection_score": 0.15074628591537476,
+    "n_nodes": 19,
+    "mu": 3.1774001121520996,
+    "alpha": 81.16999816894531,
+    "gap": 7.023262023925781
+  },
+  "paired_seeds": [
+    {
+      "fit_seed": 271828,
+      "deploy_seed": 314159
+    },
+    {
+      "fit_seed": 271829,
+      "deploy_seed": 314259
+    },
+    {
+      "fit_seed": 271830,
+      "deploy_seed": 314359
+    },
+    {
+      "fit_seed": 271831,
+      "deploy_seed": 314459
+    },
+    {
+      "fit_seed": 271832,
+      "deploy_seed": 314559
+    },
+    {
+      "fit_seed": 271833,
+      "deploy_seed": 314659
+    },
+    {
+      "fit_seed": 271834,
+      "deploy_seed": 314759
+    },
+    {
+      "fit_seed": 271835,
+      "deploy_seed": 314859
+    }
+  ],
+  "note": "Online live N is deploy_particles; fit_particles is inactive in this branch."
+}

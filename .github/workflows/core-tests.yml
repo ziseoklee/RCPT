@@ -1,0 +1,28 @@
+name: core-tests
+
+on:
+  push:
+    branches: [main, "refactor/**", "revision/**"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e '.[test]'
+      - name: Preflight
+        run: python preflight.py
+      - name: Core tests
+        run: make test-core
+      - name: Revision tests
+        run: make test-revision
+      - name: CPU example
+        run: make demo

@@ -1,0 +1,36 @@
+{
+  "protocol": "saved-sample-rank4-external-evaluation-v1",
+  "methods": ["vcg_rank4"],
+  "seeds": {
+    "260825": {
+      "vcg_rank4": {
+        "root": "results/dlsm_pc_rank4_deploy_seed260825_20260923/samples",
+        "filename": "vcg.pt"
+      }
+    },
+    "260826": {
+      "vcg_rank4": {
+        "root": "results/dlsm_pc_rank4_deploy_seed260826_20260923/samples",
+        "filename": "vcg.pt"
+      }
+    },
+    "260827": {
+      "vcg_rank4": {
+        "root": "results/dlsm_pc_rank4_deploy_seed260827_20260923/samples",
+        "filename": "vcg.pt"
+      }
+    },
+    "260828": {
+      "vcg_rank4": {
+        "root": "results/dlsm_pc_rank4_deploy_seed260828_20260923/samples",
+        "filename": "vcg.pt"
+      }
+    },
+    "260829": {
+      "vcg_rank4": {
+        "root": "results/dlsm_pc_rank4_deploy_seed260829_20260923/samples",
+        "filename": "vcg.pt"
+      }
+    }
+  }
+}

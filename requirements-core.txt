@@ -1,0 +1,9 @@
+# Minimal source-inspection / core-test dependencies.
+# Choose the CPU or CUDA PyTorch wheel appropriate for your machine.
+torch==2.6.0
+numpy
+scipy
+pandas
+matplotlib
+POT
+pytest

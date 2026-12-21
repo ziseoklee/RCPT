@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "risk-calibrated-proposal-transport"
+version = "0.2.0"
+description = "Finite-particle risk calibration for diffusion proposal transport"
+readme = "README.md"
+requires-python = ">=3.11"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.0",
+]
+
+[project.optional-dependencies]
+# The subset-weight regression imports the Checker sampler, whose import tree
+# uses tqdm and scipy even though these tests do not launch a toy experiment.
+test = ["pytest>=8", "scipy", "tqdm"]
+toy = ["scipy", "pandas", "matplotlib", "POT", "tqdm"]
+
+[tool.setuptools.packages.find]
+include = ["rcpt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+results/
+outputs/
+*.pt
+*.pth
+*.ckpt
+image/dlsm_rcpt/data/
+image/dlsm_rcpt/checkpoints/
+image/dlsm_rcpt/vendor/
+third_party/EEGSDE/pretrained_models/
+third_party/EEGSDE/data/
+molecule/data/
+molecule/checkpoints/
+.env
+.env.*
+*.pem
+*.key
+/docs/
+
+# Exploratory Gaussian mixture experiments
+/GMM/
+/multi_expert_gmm_checker/
+/2d_synthetic/run_component_basis_ablation.py
+/scripts/run_checker_component_basis_sweep.sh
+/scripts/run_fit8_eval10k_six_baselines_2gpu.sh
+/scripts/merge_fit8_eval10k_six_baselines.py
+
+# Local release notes and machine-specific job scheduling
+/REPRODUCTION.md
+/REPRODUCTION_STATUS.md
+/scripts/launch_scaffold_basis12_n64deploy_remote.sh

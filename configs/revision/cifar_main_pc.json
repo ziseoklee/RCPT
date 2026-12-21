@@ -1,0 +1,44 @@
+{
+  "seeds": [
+    104102,
+    260930,
+    260931,
+    370601,
+    572907,
+    603845,
+    695152,
+    731485,
+    829743,
+    946010
+  ],
+  "target_power": 1,
+  "anchor_scale": 1.5,
+  "n_fit": 16,
+  "n_eval": 128,
+  "count": 32,
+  "num_times": 16,
+  "steps": 1000,
+  "snr": 0.16,
+  "ridge": 0.0001,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "methods": [
+    "anchor",
+    "vcg",
+    "direct_loo",
+    "rcpt"
+  ],
+  "terminal_potential": "historical log(softmax+1e-8)",
+  "risk_law": "class-conditional noised test images; PF surrogate, not exact target-law risk",
+  "transfer": "Predictor-only half coefficient; corrector remains at Anchor; not full-generator equivalence"
+}

@@ -1,0 +1,14 @@
+ase==3.19.0
+imageio==2.37.4
+matplotlib==3.11.1
+msgpack==1.2.1
+numpy==2.4.4
+pandas==3.0.5
+pillow==12.2.0
+pytest==9.1.1
+rdkit==2026.3.4
+scipy==1.17.1
+setuptools==78.1.0
+torch==2.6.0
+openbabel-wheel==3.1.1.23
+tqdm==4.66.5

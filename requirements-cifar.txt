@@ -1,0 +1,15 @@
+# Install the CPU/CUDA wheel variant matching your platform.
+torch==2.6.0
+torchvision==0.21.0
+numpy
+scipy
+pandas
+matplotlib
+pillow
+pytest
+tqdm
+pyarrow
+ml-collections
+gdown
+clean-fid
+transformers
